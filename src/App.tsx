@@ -25,7 +25,7 @@ export default function App() {
           <h2 id="updates-heading" className="section-heading">Updates</h2>
           <div className="news-item">
             <time dateTime="2026-01">Jan 2026</time>
-            <p>Joined IIT Madras as a Doctoral Research Scholar.</p>
+            {/* <p>Joined IIT Madras as a Doctoral Research Scholar.</p> */}
           </div>
         </section>
       </main>
