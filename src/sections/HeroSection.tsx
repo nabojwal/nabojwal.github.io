@@ -18,7 +18,7 @@ export default function HeroSection() {
           <ul className="profile-links" aria-label="Academic profiles and CV">
             <li><a href={PROFILE.scholar} target="_blank" rel="noreferrer">Google Scholar</a></li>
             <li><a href={PROFILE.github} target="_blank" rel="noreferrer">GitHub</a></li>
-            <li><a href={cv} target="_blank" rel="noreferrer" aria-label="CV (PDF, opens in a new tab)">CV</a></li>
+            {/* <li><a href={cv} target="_blank" rel="noreferrer" aria-label="CV (PDF, opens in a new tab)">CV</a></li> */}
           </ul>
         </div>
       </div>
