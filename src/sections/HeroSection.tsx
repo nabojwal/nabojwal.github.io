@@ -23,9 +23,7 @@ export default function HeroSection() {
         </div>
       </div>
       <p className="biography">
-        I am a PhD Research Fellow at <a href="https://www.iitm.ac.in/" target="_blank" rel="noreferrer">IIT Madras</a>, advised by{' '}
-        <a href="https://sites.google.com/view/rupsa-bhattacharjee-phd" target="_blank" rel="noreferrer">Dr. Rupsa Bhattacharjee</a>.
-        My research focuses on MRI reconstruction and scientific machine learning. Previously, at{' '}
+        I am a PhD Research Fellow at <a href="https://www.iitm.ac.in/" target="_blank" rel="noreferrer">IIT Madras</a>.
         /* {/* <a href="https://www.tezu.ernet.in/" target="_blank" rel="noreferrer">Tezpur University</a>, I worked on manifold-guided attention for brain MRI classification and learning methods for physiological signals. */} */
       </p>
     </section>
