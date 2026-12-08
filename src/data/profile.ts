@@ -1,7 +1,7 @@
 export const PROFILE = {
   name: 'Nabojwal Acharjee',
   title: 'PhD Research Fellow',
-  department: 'Department of Medical Sciences & Technology',
+  // department: 'Department of Medical Sciences & Technology',
   institution: 'Indian Institute of Technology Madras',
   location: 'Chennai, Tamil Nadu, India',
   email: 'nabojwal@gmail.com',
